@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>विवाह निमंत्रण</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: 'Georgia', serif;
+}
+
+body{
+  background:#000;
+  overflow:hidden;
+}
+
+/* common page style */
+.page{
+  width:100%;
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  position:absolute;
+  top:0;
+  left:0;
+  transition:1s;
+}
+
+/* ---------- First Page ---------- */
+#page1{
+  background:linear-gradient(135deg,#2c003e,#000);
+  color:#f5d76e;
+  cursor:pointer;
+}
+
+.card{
+  border:3px solid gold;
+  padding:30px;
+  text-align:center;
+  width:90%;
+  max-width:400px;
+  background:rgba(0,0,0,0.6);
+}
+
+.card h1{
+  font-size:28px;
+  margin-bottom:20px;
+}
+
+.names{
+  font-size:26px;
+  margin:15px 0;
+}
+
+.heart{
+  font-size:30px;
+  color:red;
+}
+
+.tap{
+  margin-top:20px;
+  font-size:14px;
+  opacity:0.8;
+}
+
+/* ---------- Second Page ---------- */
+#page2{
+  background:linear-gradient(135deg,#4b0000,#120000);
+  color:#fff;
+  transform:translateX(100%);
+}
+
+.details{
+  border:3px solid gold;
+  padding:25px;
+  width:90%;
+  max-width:400px;
+  background:rgba(0,0,0,0.6);
+  text-align:center;
+}
+
+.details h2{
+  color:#f5d76e;
+  margin-bottom:15px;
+}
+
+.details p{
+  margin:10px 0;
+  font-size:18px;
+}
+
+.footer{
+  margin-top:15px;
+  font-size:14px;
+  color:#ddd;
+}
+</style>
+</head>
+
+<body>
+
+<!-- First Page -->
+<div class="page" id="page1" onclick="openSecondPage()">
+  <div class="card">
+    <h1>💐 विवाह निमंत्रण 💐</h1>
+    <div class="names">रवि सिंह</div>
+    <div class="heart">❤️</div>
+    <div class="names">खुशबू सिंह</div>
+    <div class="tap">👉 आगे बढ़ने के लिए टैप करें</div>
+  </div>
+</div>
+
+<!-- Second Page -->
+<div class="page" id="page2">
+  <div class="details">
+    <h2>शुभ विवाह कार्यक्रम</h2>
+
+    <p>🌼 शुभ तिलक<br>
+    25 अप्रैल 2026</p>
+
+    <p>🌸 शुभ हल्दी<br>
+    27 अप्रैल 2026</p>
+
+    <p>💍 शुभ विवाह<br>
+    28 अप्रैल 2026</p>
+
+    <div class="footer">
+      आपकी गरिमामयी उपस्थिति<br>
+      हमारे लिए सौभाग्य की बात होगी 🙏
+    </div>
+  </div>
+</div>
+
+<script>
+function openSecondPage(){
+  document.getElementById("page2").style.transform="translateX(0)";
+  document.getElementById("page1").style.transform="translateX(-100%)";
+}
+</script>
+
+</body>
+</html>
